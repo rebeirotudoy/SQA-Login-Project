@@ -20,7 +20,7 @@ def login():
         if username == "" or password == "":
             error = "All fields are required."
 
-        elif username == VALID_USERNAME:
+        elif username == VALID_USERNAME and password == VALID_PASSWORD:
             return render_template(
                 "dashboard.html",
                 username=username
